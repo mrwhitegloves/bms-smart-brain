@@ -114,6 +114,8 @@ function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <head>
+        {/* Login and tracking, managed in the CRM (Links). Keep it first in the head. */}
+        <script src="https://crm-api.engenx.in/api/public/link-gate/building-management-system.js" />
         <HeadContent />
       </head>
       <body>
